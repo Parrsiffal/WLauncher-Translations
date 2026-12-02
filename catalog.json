@@ -3,7 +3,7 @@
   "translations": [
     {
       "id": "wl-linggango-666cf",
-      "name": "Linggango на русском",
+      "name": "Linggango V6.6.6cf — перевод 1.0.0",
       "pack": "Linggango",
       "curseforgeProject": 1343057,
       "packVersion": "6.6.6cf",
@@ -15,9 +15,11 @@
       "url": "https://github.com/AxopupelBruh/linggango-ru/releases/download/v1.0.0/linggango-ru-v6.6.6.zip",
       "bytes": 13814962,
       "sha256": "6c2caa1c79b1688b3332531c3e111a62999889f012656af29d7cd9dade823a94",
-      "overlay": "linggango/1.0.0/ru.json",
+      "overlay": "linggango/V6.6.6cf/1.0.0/ru.json",
       "overlaySha256": "8a099827d32263d607ac7ea77246bb1b914b26ac04b6323d0cb3ff6bc90c0a54",
-      "overlayBytes": 93794
+      "overlayBytes": 93794,
+      "slug": "linggango",
+      "layout": "linggango-full"
     }
   ],
   "product": "WLauncher-Translations"
