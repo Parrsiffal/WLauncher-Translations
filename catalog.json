@@ -2,6 +2,28 @@
   "schema": 1,
   "translations": [
     {
+      "id": "wl-linggango-668",
+      "name": "Linggango V6.6.8 — перевод 1.0.0",
+      "pack": "Linggango",
+      "curseforgeProject": 1343057,
+      "packVersion": "6.6.8",
+      "minecraft": "1.20.1",
+      "edition": "1.0.0",
+      "author": "WLauncher",
+      "baseAuthor": "AxopupelBruh",
+      "baseVersion": "v1.0.0",
+      "url": "https://github.com/AxopupelBruh/linggango-ru/releases/download/v1.0.0/linggango-ru-v6.6.6.zip",
+      "bytes": 13814962,
+      "sha256": "6c2caa1c79b1688b3332531c3e111a62999889f012656af29d7cd9dade823a94",
+      "overlay": "linggango/V6.6.8/1.0.0/ru.json",
+      "overlaySha256": "fa5bc4b05f66b98993fcc3209eecd5327bc663850e2379803e32bdabac82a911",
+      "overlayBytes": 455012,
+      "slug": "linggango",
+      "layout": "linggango-quests-v2",
+      "questPatchSha256": "5c70407f6dd9ff623cbfef28019e48d72be0eadb5b3b634c14be8d4ff978be6f",
+      "questPatchBytes": 9960692
+    },
+    {
       "id": "wl-linggango-667",
       "name": "Linggango V6.6.7 — перевод 1.0.0",
       "pack": "Linggango",
